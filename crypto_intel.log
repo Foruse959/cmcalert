@@ -1,0 +1,38 @@
+2026-01-30 11:07:07,873 - __main__ - INFO - Fetching market data...
+2026-01-30 11:07:07,874 - __main__ - ERROR - Error in main loop: 'NoneType' object has no attribute 'fetch_and_combine'
+Traceback (most recent call last):
+  File "C:\Users\STUDENT\.gemini\antigravity\scratch\crypto-intel-agent\main.py", line 247, in run_once
+    coins = await self.fetch_market_data()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\STUDENT\.gemini\antigravity\scratch\crypto-intel-agent\main.py", line 140, in fetch_market_data
+    coins = self.data_aggregator.fetch_and_combine(limit=limit)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'fetch_and_combine'
+2026-01-30 11:07:44,584 - __main__ - INFO - ==================================================
+2026-01-30 11:07:44,585 - __main__ - INFO - Crypto Market Intelligence Agent
+2026-01-30 11:07:44,585 - __main__ - INFO - ==================================================
+2026-01-30 11:07:44,585 - __main__ - INFO - Initializing...
+2026-01-30 11:07:44,588 - __main__ - INFO - 
+Checking data sources...
+2026-01-30 11:07:47,405 - __main__ - WARNING -   Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID to enable
+2026-01-30 11:07:47,405 - __main__ - INFO - 
+==================================================
+2026-01-30 11:07:47,405 - __main__ - INFO - Initialization complete!
+2026-01-30 11:07:47,405 - __main__ - INFO - ==================================================
+
+2026-01-30 11:07:47,406 - __main__ - INFO - Fetching market data...
+2026-01-30 11:07:47,406 - api.aggregator - INFO - Trying CoinPaprika (free)...
+2026-01-30 11:07:47,560 - api.coinpaprika - INFO - CoinPaprika: Fetched 2000 coins
+2026-01-30 11:07:47,562 - api.aggregator - INFO - Enriching top 50 coins with CoinGecko categories...
+2026-01-30 11:07:49,444 - api.aggregator - INFO - Enriched 50 coins with CoinGecko categories
+2026-01-30 11:07:49,451 - __main__ - INFO - Updating narrative mappings...
+2026-01-30 11:07:49,452 - __main__ - INFO - Active narratives: 0
+2026-01-30 11:07:49,453 - __main__ - INFO - Recalculating rankings...
+2026-01-30 11:07:49,454 - __main__ - INFO -   - 1h: 0 narratives ranked
+2026-01-30 11:07:49,454 - __main__ - INFO -   - 24h: 0 narratives ranked
+2026-01-30 11:07:49,455 - __main__ - INFO -   - 7d: 0 narratives ranked
+2026-01-30 11:07:49,455 - __main__ - INFO - Detecting alerts...
+2026-01-30 11:07:49,526 - __main__ - INFO - Detected 252 alerts
+2026-01-30 11:08:13,096 - __main__ - INFO - Saving snapshots...
+2026-01-30 11:08:13,350 - __main__ - INFO - Saved price snapshots for 2000 coins
+2026-01-30 11:08:13,352 - database.db - INFO - Cleaned up 0 old price history records
